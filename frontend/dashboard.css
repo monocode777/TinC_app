@@ -1,0 +1,86 @@
+/* Paleta amarilla y moderna */
+:root {
+    --amarillo-principal: #ffc107;
+    --amarillo-oscuro: #ffb300;
+    --gris-fondo: #f8f9fa;
+    --gris-texto: #333;
+    --borde-radius: 12px;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  body {
+    background-color: var(--gris-fondo);
+    color: var(--gris-texto);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  header {
+    background-color: var(--amarillo-principal);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  header h1 {
+    color: white;
+  }
+  
+  nav button {
+    background-color: white;
+    color: var(--amarillo-oscuro);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: var(--borde-radius);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  nav button:hover {
+    background-color: #ffe082;
+  }
+  
+  main {
+    flex: 1;
+    padding: 2rem;
+  }
+  
+  .bienvenida {
+    background: rgb(201, 37, 37);
+    padding: 1.5rem;
+    border-radius: var(--borde-radius);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+  }
+  
+  .acciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .acciones button {
+    background-color: var(--amarillo-principal);
+    border: none;
+    padding: 1rem;
+    color: white;
+    font-size: 1rem;
+    border-radius: var(--borde-radius);
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .acciones button:hover {
+    background-color: var(--amarillo-oscuro);
+  }
+  

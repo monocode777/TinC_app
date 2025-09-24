@@ -1,0 +1,156 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #c97808;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  gap: 50px;
+  background-color: #efdd76;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeSlideIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.image-side img {
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+
+}
+.image-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.image-side img {
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.image-side img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+.form-side {
+  width: 340px;
+}
+
+.form-side h2 {
+  text-align: center;
+  color: #f4b400;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: border 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #f4b400;
+  outline: none;
+}
+
+input.valid,
+select.valid {
+  border-color: #4caf50;
+}
+
+input.invalid,
+select.invalid {
+  border-color: #e53935;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background-color: #f4b400;
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #d89500;
+  transform: translateY(-2px);
+}
+
+/* Para mensajes debajo del formulario */
+.success-message,
+.error-message {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.success-message {
+  background-color: #d4edda;
+  color: #2e7d32;
+  border: 1px solid #c3e6cb;
+}
+
+.error-message {
+  background-color: #fddede;
+  color: #c62828;
+  border: 1px solid #f5c6cb;
+}
+.image-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeZoomIn 1s ease forwards;
+  opacity: 0;
+  transform: scale(0.95);
+}
+
+@keyframes fadeZoomIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

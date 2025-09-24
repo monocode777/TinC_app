@@ -1,0 +1,110 @@
+:root {
+    --amarillo-principal: #FFDD00;
+    --amarillo-secundario: #FFC300;
+    --amarillo-brillante: #FFF84C;
+    --blanco: #FFFFFF;
+    --fondo-negro: #121212;
+  }
+  
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, var(--fondo-negro) 0%, #1a1a1a 100%);
+    color: var(--blanco);
+    font-family: 'Orbitron', sans-serif; /* Fuente futurista */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+  }
+  
+  .construction-container {
+    background: rgba(255, 221, 0, 0.1);
+    border: 2px solid var(--amarillo-principal);
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow:
+      0 0 10px var(--amarillo-principal),
+      0 0 20px var(--amarillo-brillante),
+      0 0 30px var(--amarillo-brillante);
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    animation: pulseGlow 3s infinite alternate;
+  }
+  
+  @keyframes pulseGlow {
+    0% {
+      box-shadow:
+        0 0 10px var(--amarillo-principal),
+        0 0 20px var(--amarillo-brillante),
+        0 0 30px var(--amarillo-brillante);
+    }
+    100% {
+      box-shadow:
+        0 0 20px var(--amarillo-brillante),
+        0 0 40px var(--amarillo-brillante),
+        0 0 60px var(--amarillo-brillante);
+    }
+  }
+  
+  .logo-tincar {
+    max-width: 180px;
+    margin: 0 auto 40px;
+    filter:
+      drop-shadow(0 0 8px var(--amarillo-brillante))
+      brightness(1.2);
+    transition: transform 0.4s ease;
+    cursor: pointer;
+  }
+  
+  .logo-tincar:hover {
+    transform: scale(1.15) rotate(3deg);
+    filter: drop-shadow(0 0 12px var(--amarillo-brillante));
+  }
+  
+  h1 {
+    font-size: 3.2rem;
+    color: var(--amarillo-principal);
+    letter-spacing: 0.2em;
+    text-shadow:
+      0 0 5px var(--amarillo-principal),
+      0 0 10px var(--amarillo-brillante),
+      0 0 20px var(--amarillo-brillante);
+    margin-bottom: 15px;
+  }
+  
+  p {
+    font-size: 1.4rem;
+    color: var(--blanco);
+    opacity: 0.8;
+    margin-bottom: 30px;
+    text-shadow: 0 0 5px rgba(255, 221, 0, 0.6);
+  }
+  
+  button {
+    background: var(--amarillo-principal);
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--fondo-negro);
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow:
+      0 0 10px var(--amarillo-principal),
+      0 0 20px var(--amarillo-brillante);
+    transition: background 0.3s ease, transform 0.3s ease;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  
+  button:hover {
+    background: var(--amarillo-brillante);
+    transform: scale(1.05);
+    box-shadow:
+      0 0 15px var(--amarillo-brillante),
+      0 0 30px var(--amarillo-brillante);
+  }
+  
